@@ -1,0 +1,2 @@
+# optional: better semantic scoring (large download)
+sentence-transformers

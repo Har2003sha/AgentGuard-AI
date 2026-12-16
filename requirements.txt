@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+langgraph
+httpx
+streamlit>=1.40
+pandas
+pydantic
+pytest
